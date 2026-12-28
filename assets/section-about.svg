@@ -1,0 +1,11 @@
+<svg width="800" height="44" viewBox="0 0 800 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .title { font: 700 22px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+    .slash { font: 700 14px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #38bdf8; }
+    .tag { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: 0.14em; fill: #38bdf8; }
+  </style>
+  <text x="0" y="29" class="title">About Me</text>
+  <line x1="215" y1="23" x2="668" y2="23" stroke="#30363d" stroke-width="1.2" />
+  <text x="678" y="27" class="slash">///</text>
+  <text x="800" y="27" text-anchor="end" class="tag">PROFILE</text>
+</svg>

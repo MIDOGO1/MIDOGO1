@@ -1,5 +1,48 @@
-<table> <tr> <td width="110" align="center" valign="middle"> <img src="./icons/profile.png" width="90" alt="Profile Picture" /> </td> <td valign="middle"> <h2>[Your Name]</h2> <p>Short description of who you are and what you like to build.</p> </td> </tr> </table>
+<div align="center">
 
-Projects
+<img src="./assets/avatar.png" width="128" height="128" alt="Mohamed Tayab (MIDO)" />
 
-<table> <tr> <td align="center" width="220"> <a href="https://github.com/MIDOGO1/PavilionMaster/"> <img src="./icons/pavilion-master.png" width="70" alt="Pavilion Master" /><br /> <strong>Pavilion Master</strong> </a><br /> <sub>Short description of Pavilion Master.</sub> </td> <td align="center" width="220"> <img src="./icons/wearlink.png" width="70" alt="WearLink" /><br /> <strong>WearLink</strong><br /> <sub>A utility app that gets WearOS watches to work with iOS.</sub> </td> </tr> </table>
+# Mohamed Tayab `(MIDO)`
+
+Egyptian tech enthusiast & casual developer  
+*Building practical tools that bridge hardware and software.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-MIDOGO1-181717?style=flat-square&logo=github)](https://github.com/MIDOGO1)
+[![X](https://img.shields.io/badge/X-@MIDO5659-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/MIDO5659)
+
+</div>
+
+---
+
+### Projects
+
+<table>
+  <tr>
+    <td width="92" align="center">
+      <img src="./assets/wearlink.png" width="68" height="68" alt="WearLink icon" />
+    </td>
+    <td>
+      <strong>WearLink</strong><br />
+      Bridges the gap between Wear OS smartwatches and iOS — bringing notifications, connectivity, and everyday watch features to iPhone users without switching ecosystems.
+    </td>
+  </tr>
+  <tr>
+    <td width="92" align="center">
+      <img src="./assets/pavilionmaster.png" width="68" height="68" alt="PavilionMaster icon" />
+    </td>
+    <td>
+      <strong><a href="https://github.com/MIDOGO1/PavilionMaster">PavilionMaster</a></strong><br />
+      A lightweight gaming control center for HP Pavilion 15 Gaming laptops, giving you direct control over fan curves, thermal behavior, and performance profiles in a clean interface.
+    </td>
+  </tr>
+</table>
+
+---
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=MIDOGO1&show_icons=true&hide_border=true&include_all_commits=true&count_private=false&rank_icon=github&theme=transparent" alt="MIDOGO1 GitHub stats" height="150" />
+</div>
+
+<div align="center">
+  <sub>Made with curiosity in Egypt</sub>
+</div>

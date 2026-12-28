@@ -1,13 +1,9 @@
-<div align="center">
-
 <img src="./assets/header.svg" width="100%" alt="Mohamed Tayab (MIDO)" />
 
-<p>
+<p align="left">
   <a href="https://github.com/MIDOGO1"><img src="https://img.shields.io/badge/GitHub-MIDOGO1-181717?style=flat-square&logo=github" alt="GitHub" /></a>
   <a href="https://x.com/MIDO5659"><img src="https://img.shields.io/badge/X-@MIDO5659-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
 </p>
-
-</div>
 
 <br />
 

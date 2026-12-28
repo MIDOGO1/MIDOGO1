@@ -9,7 +9,7 @@
 
 Hey there! I'm **Mohamed Tayab** (also known as **MIDO**), an Egyptian tech enthusiast and casual developer based and raised in Saudi Arabia.
 
-I like building practical tools that bridge hardware and software — whether that's getting Wear OS watches working smoothly on iOS or taking full control of laptop cooling and performance.
+I like building practical tools that bridge hardware and software. Whether that's getting Wear OS watches working smoothly on iOS or taking full control of laptop cooling and performance. Keep checking to see more interesting experiments and releases!
 
 <img src="./assets/section-projects-v3.svg" width="100%" alt="Projects" />
 
